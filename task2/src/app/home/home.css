@@ -1,0 +1,30 @@
+.welcome-container {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-container h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+}
+
+.welcome-container p {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+
+.welcome-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  color: white;
+  background-color: #007acc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.welcome-btn:hover {
+  background-color: #005f99;
+}
